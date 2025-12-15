@@ -105,6 +105,12 @@ return [
         ),
     ],
 
+    'aliases' => [
+        // ...
+        'MyService' => App\Facades\MyServiceFacade::class,
+    ],
+
+
     /*
     |--------------------------------------------------------------------------
     | Maintenance Mode Driver
